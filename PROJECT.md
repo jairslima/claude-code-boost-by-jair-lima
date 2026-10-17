@@ -40,7 +40,7 @@ cp -r skills/boost ~/.claude/skills/boost
 
 ## Estado atual
 
-Publicado em 2026-09-03. Skill funcional e instalada localmente na máquina do autor (`C:\Users\jairs\.claude\skills\boost\SKILL.md`). Ainda sem uso real registrado em tarefa de produção.
+Publicado em 2026-09-03. Skill funcional e instalada localmente na máquina do autor (`~/.claude/skills/boost/SKILL.md`). Ainda sem uso real registrado em tarefa de produção.
 
 ## Próximos passos
 

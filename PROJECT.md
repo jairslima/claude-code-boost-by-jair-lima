@@ -61,4 +61,13 @@ Preparado pacote completo em `agensi-package/` sem alterar a skill original em `
 - `agensi-package/AGENSI_SUBMISSION.md`: textos prontos (Display Name, Summary, Action Bullets, Full Description, tags e guia passo a passo para `https://www.agensi.io/sell`).
 - `agensi-package/AUDIT_REPORT.md`: auditoria técnica e verificação dos 8 pontos de segurança da plataforma.
 
-**Pendência de higiene no repositório GitHub:** existe um arquivo avulso rastreado na raiz (`C:Usersjairs.claude_inss_guias`, 18 bytes, conteúdo `2026-09|concluido`). Ele não contém credenciais e não foi incluído nos arquivos `.zip`, mas aguarda autorização do autor para remoção via `git rm`.
+Submetida ao Agensi.io em 2026-12-05 como listagem gratuita, em revisão (24 a 48 horas). Demo da listagem deixada vazia de propósito: o Agensi gerou uma sessão de exemplo inventada e ela foi removida; só reabastecer com saída real do `/boost`.
+
+## Correções de segurança
+
+**2026-12-05: arquivo de controle local versionado por engano (commit `087696e`).**
+- O que era: `C:Usersjairs.claude_inss_guias` (18 bytes, `2026-09|concluido`) estava no repositório público desde o commit `f19c339` (2026-10-17).
+- Risco: baixo (nenhum segredo, só indica que as guias de setembro foram feitas), mas era dado pessoal fora do lugar.
+- Causa: a rotina de controle do `CLAUDE.md` global usava caminhos com barra invertida no Git Bash, que as descarta e cria um arquivo `C:Usersjairs...` na pasta atual; um `git add` em lote o publicou.
+- O que mudou: arquivo removido do repositório e do disco (continua no histórico, conteúdo inofensivo, sem reescrita); `CLAUDE.md` global passou a usar barras normais; `audit-vulnerabilidades.py` ganhou a checagem `arquivos_suspeitos_versionados` (acusa ALTO para `.claude_*` e `C:Users*` rastreados, mesmo em projeto sem código).
+- Verificação: repositório de teste com os dois padrões gerou 2 achados; os outros repositórios de Claude, Codex, Gemini e Antigravity foram conferidos e não têm o problema.

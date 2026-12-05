@@ -50,3 +50,15 @@ Publicado em 2026-09-03. Skill funcional e instalada localmente na máquina do a
 ## Problemas conhecidos / bugs abertos
 
 Nenhum registrado até o momento (skill recém-criada, sem uso real ainda).
+
+## Pacote de submissão para o Agensi.io (v1.1.0, 2026-12-05)
+
+Preparado pacote completo em `agensi-package/` sem alterar a skill original em `skills/boost/SKILL.md`:
+
+- `agensi-package/claude-code-boost-by-jair-lima-en.zip`: pacote principal em inglês (`boost/SKILL.md`, `boost/references/dispatch-templates.md`, `boost/references/verification-checklist.md`) compatível com a especificação Agent Skills (`agentskills.io`).
+- `agensi-package/claude-code-boost-by-jair-lima-pt.zip`: pacote equivalente em português do Brasil.
+- `agensi-package/logo-512x512.png`: ícone oficial PNG 512x512 sem texto.
+- `agensi-package/AGENSI_SUBMISSION.md`: textos prontos (Display Name, Summary, Action Bullets, Full Description, tags e guia passo a passo para `https://www.agensi.io/sell`).
+- `agensi-package/AUDIT_REPORT.md`: auditoria técnica e verificação dos 8 pontos de segurança da plataforma.
+
+**Pendência de higiene no repositório GitHub:** existe um arquivo avulso rastreado na raiz (`C:Usersjairs.claude_inss_guias`, 18 bytes, conteúdo `2026-09|concluido`). Ele não contém credenciais e não foi incluído nos arquivos `.zip`, mas aguarda autorização do autor para remoção via `git rm`.
